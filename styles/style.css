@@ -1240,6 +1240,7 @@
     .project-card {
         min-width: 0;
         background: var(--white);
+        border-radius: 0.5rem;
         box-shadow:
             0 1px 2px rgba(7, 19, 30, 0.03),
             0 8px 24px rgba(7, 19, 30, 0.025);
@@ -1255,6 +1256,8 @@
         width: 100%;
         height: clamp(13rem, 20vw, 18rem);
         overflow: hidden;
+        border-top-left-radius: 0.5rem;
+        border-top-right-radius: 0.5rem;
     }
 
     .project-card__image--green {
