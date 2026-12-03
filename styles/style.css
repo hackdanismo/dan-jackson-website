@@ -644,6 +644,7 @@
 
     /* Intro. */
     .about__intro {
+        padding: 3rem 0;
         max-width: 38rem;
     }
 
@@ -1048,6 +1049,31 @@
         align-items: center;
         gap: clamp(3rem, 7vw, 7rem);
         padding-right: clamp(3rem, 7vw, 7rem);
+        flex-shrink: 0;
+    }
+
+    .logo-marquee__mask {
+        mask-type: luminance;
+    }
+
+    .logo-marquee__logo--hastings {
+        enable-background: new 0 0 627.3 102.2;
+    }
+
+    .logo-marquee__logo--hastings .st0,
+    .logo-marquee__logo--hastings .st1,
+    .logo-marquee__logo--hastings .st2 {
+        fill: #fff;
+    }
+
+    .logo-marquee__logo--hastings .st2 {
+        fill-rule: evenodd;
+        clip-rule: evenodd;
+    }
+
+    .logo-marquee__logo--focus {
+        height: 50px;
+        width: auto;
         flex-shrink: 0;
     }
 
