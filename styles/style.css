@@ -4,13 +4,13 @@
     :root {
         --navy: #07131e;
         --dark-teal: #0b3d3a;
-        --teal: #168278;
+        --teal: #126e65;
         --teal-light: #6fc2b5;
         --green: #164f49;
         --off-white: #f5f2ec;
         --light-grey: #e8e8e4;
         --text: #111820;
-        --text-muted: #6f777c;
+        --text-muted: #626a70;
         --peach: #f1dfc7;
         --lavender: #d8d6f2;
         --sage: #d6e5d8;
@@ -1467,6 +1467,10 @@
         background: currentColor;
     }
 
+    .skills-panel .eyebrow {
+        color: var(--teal-light);
+    }
+
     .skills-panel {
         position: relative;
         overflow: hidden;
@@ -1797,7 +1801,7 @@
     .footer__content h2 {
         font-size: clamp(0.875rem, 7vw, 1rem);
         text-transform: uppercase;
-        color: var(--teal);
+        color: var(--teal-light);
         /* Make the underline size itself relative to the heading text. */
         display: inline-flex;
         flex-direction: column;
