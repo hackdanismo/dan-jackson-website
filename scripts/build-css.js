@@ -16,7 +16,7 @@ for (const name of ["main", "deferred"]) {
     ], { stdio: "inherit" });
 
     // External URLs are preserved by Bun. Rebase them from styles/ to dist/styles/.
-    // Keeping fonts external also lets the HTML font preload share the same cache entry.
+    // Keep font URLs pointing to the shared files in fonts/.
     const css = readFileSync(output, "utf8");
     writeFileSync(output, css.replaceAll("../fonts/", "../../fonts/"));
 }
