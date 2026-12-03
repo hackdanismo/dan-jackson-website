@@ -19,3 +19,6 @@ marquees.forEach((marquee) => {
 
     track.appendChild(clone);
 });
+
+// Explicit ESM avoids CommonJS compatibility wrappers in the browser bundle.
+export {};

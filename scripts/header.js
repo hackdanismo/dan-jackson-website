@@ -12,3 +12,6 @@ if (header && main) {
     const observer = new ResizeObserver(updateMainOffset);
     observer.observe(header);
 }
+
+// Explicit ESM avoids CommonJS compatibility wrappers in the browser bundle.
+export {};
