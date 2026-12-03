@@ -723,6 +723,22 @@
         transform: scale(1.035);
     }
 
+    .project-card__status {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        z-index: 1;
+        padding: 0.4rem 0.85rem;
+        border: 1px solid rgba(7, 19, 30, 0.12);
+        border-radius: 999px;
+        background: var(--off-white);
+        color: var(--navy);
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.2;
+        box-shadow: 0 2px 8px rgba(7, 19, 30, 0.1);
+    }
+
     .project-card__content {
         padding: 1.5rem;
     }
