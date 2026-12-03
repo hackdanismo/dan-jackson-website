@@ -8,6 +8,23 @@ The website is hosted on `GitHub pages` here: `https://hackdanismo.github.io/dan
 
 `GitHub` pages provides the SSL certificate to allow the website to use `https`.
 
+## Browser caching
+GitHub Pages currently serves assets with `Cache-Control: max-age=600`
+(10 minutes, confirmed on the live JavaScript response). GitHub Pages does not
+support custom response headers, so adding `_headers`, `.htaccess`, or HTML
+cache meta tags will not extend this lifetime.
+
+To resolve Lighthouse's cache lifetime warning, configure a CDN in front of the
+custom domain or move to hosting that supports response headers. Before enabling
+year-long caching, give CSS, JavaScript, images and fonts content-hashed filenames
+and update their references during the build. Serve those versioned assets with
+`Cache-Control: public, max-age=31536000, immutable`, and serve HTML with
+`Cache-Control: no-cache` so visitors discover new asset URLs on each deployment.
+Do not apply immutable caching to the current unversioned asset paths.
+
+The browser scripts use explicit ES modules so Bun can bundle them without
+CommonJS compatibility helpers. The Node CSS build script remains CommonJS.
+
 ## Domain
 The `domain` of `danjackson.com` was purchased from [https://www.lcn.com/](https://www.lcn.com/) on `Tuesday 18th August, 2026` and has been paid for 12-months. The `DNS` was setup inside of the Control Panel within LCN once logged in using the account.
 
