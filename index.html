@@ -21,6 +21,9 @@
 
         <!-- Stylesheets -->
         <link rel="stylesheet" href="dist/styles/main.css">
+        <!-- Fetch lower-page styles without blocking the initial render. -->
+        <link rel="stylesheet" href="dist/styles/deferred.css" media="print" onload="this.onload=null;this.media='all'">
+        <noscript><link rel="stylesheet" href="dist/styles/deferred.css"></noscript>
 
         <!-- Open Graph (OG) -->
         <meta property="og:type" content="website">

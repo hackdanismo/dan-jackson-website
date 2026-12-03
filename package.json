@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "npm run build:css && npm run build:js",
-    "build:css": "bun build ./styles/main.css --outfile ./dist/styles/main.css --minify",
+    "build:css": "node scripts/build-css.js",
     "build:js": "bun build ./scripts/main.js --outfile ./dist/scripts/main.js --minify"
   },
   "repository": {

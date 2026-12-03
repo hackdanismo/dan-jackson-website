@@ -21,6 +21,16 @@ When making changes to the code, `CSS` and `JavaScript` updates should be minifi
 $ npm run build
 ```
 
+The CSS build produces `dist/styles/main.css` for the reset, shared layout,
+navigation and hero, and `dist/styles/deferred.css` for the remaining sections.
+The latter loads without blocking rendering, with a normal stylesheet fallback
+when JavaScript is disabled. Keep styles needed in the first viewport in
+`styles/style.css` and lower-page styles in `styles/deferred.css`.
+The build keeps fonts external and rebases their URLs for `dist/styles/`, so
+they can be cached separately and reuse the font preload in `index.html`.
+The grid includes only the column classes currently used by the page; add any
+new column sizes to `styles/grid.css` when changing the markup.
+
 ## Screenshots
 Screenshot showing the `Google Search Console`:
 <img width="1352" height="725" alt="Google Search Console" src="https://github.com/user-attachments/assets/8cb73ab5-d2a4-435d-ad95-87b69b265d21" />
