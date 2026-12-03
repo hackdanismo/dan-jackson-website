@@ -22,11 +22,15 @@ $ npm run build
 ```
 
 The CSS build produces `dist/styles/main.css` for the reset, shared layout,
-navigation and hero, and `dist/styles/deferred.css` for the remaining sections.
+navigation and hero, and inlines it into the generated `critical-css` style
+element in `index.html` to avoid a render-blocking stylesheet request. Edit
+the source files in `styles/`, then run the build and commit the updated
+`index.html` alongside the output files; do not edit the inline CSS directly.
+It also produces `dist/styles/deferred.css` for the remaining sections.
 The latter loads without blocking rendering, with a normal stylesheet fallback
 when JavaScript is disabled. Keep styles needed in the first viewport in
 `styles/style.css` and lower-page styles in `styles/deferred.css`.
-The build keeps fonts external and rebases their URLs for `dist/styles/`, so
+The build keeps fonts external and rebases their URLs for each destination, so
 they can be cached separately and reuse the font preload in `index.html`.
 The grid includes only the column classes currently used by the page; add any
 new column sizes to `styles/grid.css` when changing the markup.
