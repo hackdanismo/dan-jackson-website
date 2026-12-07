@@ -1,6 +1,6 @@
 {
   "name": "dan-jackson-website",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "description": "Personal website for Dan Jackson, a UK-based web developer.",
   "main": "index.js",
   "engines": {
